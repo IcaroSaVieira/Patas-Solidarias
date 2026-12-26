@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patas Solidarias</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="topo">
+        <img src="assets/logo.png" width="50px" id="logo" alt="Logo Patas Solidárias">
+        <button type="button" id="btnTitulo" onclick="mostrarTela('secHome')">
+            <h3 id="titulo">Patas Solidarias</h3>
+        </button>
+        <div class="perfil">
+            <button type="button" id="btnPerfil" onclick="mostrarTela('secCadUsuario')">
+                <img src="assets/usuario.png" width="40px" height="40px" id="perfil" alt="Perfil">
+            </button>
+        </div>
+    </header>
+
+    <section id="secHome">
+        <img src="assets/capa.png" id="capa" width="100%" height="350px" alt="Capa">
+        <span class="info1">
+            <h2>Adote seu pet:</h2>
+            <button type="button" id="btnVerMais" onclick="mostrarTela('secVerMais')">Ver Mais</button>
+        </span>
+        <div class="anuncio">
+            <button type="button" id="esqBTN">⬅</button>
+            <div id="Anuncios" class="trilho">
+                <div class="bloco1">
+                    <img src="assets/gato.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Goulart</p>
+                </div>
+
+                <div class="bloco1">
+                    <img src="assets/anm1.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Zoe</p>
+                </div>
+
+                <div class="bloco1">
+                    <img src="assets/ANM2.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Pudim</p>
+                </div>
+
+                <div class="bloco1">
+                    <img src="assets/anm3.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Fumaca</p>
+                </div>
+
+                <div class="bloco1">
+                    <img src="assets/anm4.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Titao</p>
+                </div>
+
+                <div class="bloco1">
+                    <img src="assets/anm5.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Mandela</p>
+                </div>
+
+                <div class="bloco1">
+                    <img src="assets/anm6.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Zoro</p>
+                </div>
+
+                <div class="bloco1">
+                    <img src="assets/anm7.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Eren</p>
+                </div>
+
+                <div class="bloco1">
+                    <img src="assets/anm8.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Bethoven</p>
+                </div>
+
+                <div class="bloco1">
+                    <img src="assets/anm9.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Frajola</p>
+                </div>
+            </div>
+            <button type="button" id="dirtBTN">➡</button>
+        </div>
+        <br>
+        <hr>
+        <section>
+            <h2>Saiba como doar seu pet</h2>
+            <p><strong>Como funciona a doação responsável: </strong> <br>
+            Se você não pode mais manter o animal, o Patas Solidárias conecta você a ONGs parceiras que 
+            acompanham o processo de triagem, orientação e adoção. <br>Ao escolher uma instituição, você preenche os 
+            dados do pet (nome, idade, raça, descrição e foto) 
+            para montar o anúncio com apoio de quem entende do assunto — <br>evitando repasses sem critério e ajudando 
+            o animal a ir para um lar seguro.</p>
+            <button type="button" id="btnONG" onclick="mostrarTela('secContato')">Encontrar ONG</button>
+        </section>
+        <br><hr>
+        <section>
+            <h2>Sobre o Patas Solidárias</h2>
+            <p>O patas solidarias e um wireframe criado a partir de uma aula por dois alunos: <a href="https://github.com/IcaroSaVieira">Icaro Magno</a> e <a href="https://github.com/GustavoSobrinho16">Gustavo Sobrinho</a>, 
+            com o objetivo de criar uma plataforma para ajudar animais a encontrarem um lar seguro e amoroso.
+            </p>
+        </section>
+    </section>
+
+    <section id="secContato" style="display: none;">
+        <h1>ONGs</h1>
+        <section class="ongs">
+            <button type="button" class="btnCard" onclick="abrirCadastroONG('Fundação Lar Peludo')">
+                <div class="cardONG">
+                    <img src="assets/ong1.jpeg" width="100px" height="100px" class="imgONG" alt="Fundação Lar Peludo">
+                    <h4>Instituto Patas Livres</h4>
+                    <p>Rua das Flores, 123 - Bairro Jardim - Cidade/Estado</p>
+                    <p>Telefone: (XX) XXXX-XXXX</p>
+                </div>
+            </button>
+
+            <button type="button" class="btnCard" onclick="abrirCadastroONG('Fundação Lar Peludo')">
+                <div class="cardONG">
+                    <img src="assets/ong2.jpeg" width="100px" height="100px" class="imgONG" alt="Fundação Lar Peludo">
+                    <h4>Fundação Lar Peludo</h4>
+                    <p>Rua das Flores, 123 - Bairro Jardim - Cidade/Estado</p>
+                    <p>Telefone: (XX) XXXX-XXXX</p>
+                </div>
+            </button>
+
+            <button type="button" class="btnCard" onclick="abrirCadastroONG('Fundação Lar Peludo')">
+                <div class="cardONG">
+                    <img src="assets/ong3.jpeg" width="100px" height="100px" class="imgONG" alt="Fundação Lar Peludo">
+                    <h4>Associação Focinho Amigo</h4>
+                    <p>Rua das Palmeiras, 1024 - Bairro Alvorada - Porto Alegre/RS</p>
+                    <p>Telefone: (XX) XXXX-XXXX</p>
+                </div>
+            </button>
+        </section>
+
+        <br><br>
+
+        <section class="ongs">
+            <button type="button" class="btnCard" onclick="abrirCadastroONG('Fundação Lar Peludo')">
+                <div class="cardONG">
+                    <img src="assets/ong4.jpeg" width="100px" height="100px" class="imgONG" alt="Fundação Lar Peludo">
+                    <h4>Projeto Abrigo & Afeto</h4>
+                    <p>Travessa do Sol, 212 - Bairro Esperança - Belo Horizonte/MG</p>
+                    <p>Telefone: (XX) XXXX-XXXX</p>
+                </div>
+            </button>
+
+            <button type="button" class="btnCard" onclick="abrirCadastroONG('Fundação Lar Peludo')">
+                <div class="cardONG">
+                    <img src="assets/ong5.jpeg" width="100px" height="100px" class="imgONG" alt="Fundação Lar Peludo">
+                    <h4>Santuário Quatro Patas</h4>
+                    <p>Rua das Acácias, 89 - Bairro Bela Vista - Curitiba/PR</p>
+                    <p>Telefone: (XX) XXXX-XXXX</p>
+                </div>
+            </button>
+
+            <button type="button" class="btnCard" onclick="abrirCadastroONG('Fundação Lar Peludo')">
+                <div class="cardONG">
+                    <img src="assets/ong6.jpeg" width="100px" height="100px" class="imgONG" alt="Fundação Lar Peludo">
+                    <h4>Rede Mão na Pata</h4>
+                    <p>Avenida dos Ipês, 450 - Bairro Primavera - Campinas/SP</p>
+                    <p>Telefone: (XX) XXXX-XXXX</p>
+                </div>
+            </button>
+        </section>
+    </section>
+
+    <section id="secCadastroPet" style="display: none;">
+        <form id="formCadastroPet" class="cadastroPet">
+            <h2>Cadastro de Pet</h2>
+            <p id="ongSelecionadaTexto"></p>
+
+            <label for="nomePet">Nome do Pet:</label>
+            <input type="text" id="nomePet" name="nomePet" required>
+
+            <label for="idadePet">Idade do Pet:</label>
+            <input type="number" id="idadePet" name="idadePet" required>
+
+            <label for="racaPet">Raça do Pet:</label>
+            <input type="text" id="racaPet" name="racaPet" required>
+
+            <label for="descricaoPet">Descrição do Pet:</label>
+            <textarea id="descricaoPet" name="descricaoPet" rows="4" cols="50" required></textarea>
+
+            <label for="fotoPet">Foto do Pet:</label>
+            <input type="file" id="fotoPet" name="fotoPet" accept="image/*" required>
+
+            <button type="submit" id="btnCadastrar">Cadastrar Pet</button>
+        </form>
+    </section>
+
+    <section id="secVerMais" style="display: none;">
+        <span class="text">
+            <h2>Veja todos os pets</h2>
+        </span>
+
+            <div class="trilho1">
+                <div class="bloco1">
+                    <img src="assets/anm1.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Zoe</p>
+                </div>
+
+                <div class="bloco1">
+                    <img src="assets/ANM2.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Pudim</p>
+                </div>
+
+                <div class="bloco1">
+                    <img src="assets/anm3.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Fumaca</p>
+                </div>
+            </div>
+
+            <div class="trilho1">
+                <div class="bloco1">
+                    <img src="assets/anm4.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Titao</p>
+                </div>
+
+                <div class="bloco1">
+                    <img src="assets/anm5.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Mandela</p>
+                </div>
+
+                <div class="bloco1">
+                    <img src="assets/anm6.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Zoro</p>
+                </div>
+            </div>
+
+            <div class="trilho1">
+                <div class="bloco1">
+                    <img src="assets/anm7.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Eren</p>
+                </div>
+
+                <div class="bloco1">
+                    <img src="assets/anm8.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Bethoven</p>
+                </div>
+
+                <div class="bloco1">
+                    <img src="assets/anm9.jpg" width="150px" height="135" class="imgPet" alt="Goulart">
+                    <p>Frajola</p>
+                </div>
+            </div>
+    </section>
+
+    <section id="secCadUsuario" style="display: none;">
+        <form id="formCadastro">
+            <h2>Cadastro</h2>
+            <label>Nome</label><br>
+            <input type="text"><br><br>
+            
+            <label>email</label><br>
+            <input type="text"><br><br>
+            
+            <label>CPF</label><br>
+            <input type="number"><br><br>
+            
+            <label>Senha</label><br>
+            <input type="password"><br><br>
+            
+            <label>Confirme sua senha</label><br>
+            <input type="password"><br><br>
+            <button type="submit" id="btnCadastrar">Cadastrar</button>
+        </form>
+
+    </section>
+</body>
+</html>

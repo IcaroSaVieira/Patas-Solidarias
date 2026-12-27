@@ -1,6 +1,7 @@
 const trilho = document.getElementById("Anuncios");
 const passo = 320;
 let ongSelecionada = "";
+let cadastroUsuario = false;
 
 const form = document.getElementById("formCadastroPet");
 const lista = document.getElementById("Anuncios");
@@ -13,7 +14,11 @@ function mostrarTela(idTela) {
     document.getElementById("secCadUsuario").style.display = "none";
 
     const alvo = document.getElementById(idTela);
-    alvo.style.display = idTela === "secCadastroPet" ? "flex" : "block";
+    if (idTela === "secCadastroPet" || idTela === "secCadUsuario") {
+        alvo.style.display = "flex";
+    } else {
+        alvo.style.display = "block";
+    }
 }
 
 document.getElementById("esqBTN").addEventListener("click", function () {
@@ -87,3 +92,29 @@ form.addEventListener("submit", function (evento) {
     form.reset();
     mostrarTela("secHome");
 });
+function perfil() {
+    if (cadastroUsuario === false) {
+        mostrarTela("secCadUsuario");
+    }else{
+        mostrarTela("secPerfil");
+    }
+}
+document.getElementById("btnCadastrarU").addEventListener("click", function () {
+    const nome = document.getElementById("nomeUsuario").value;
+    const email = document.getElementById("emailUsuario").value;
+    const cpf = document.getElementById("cpfUsuario").value;
+    const senha = document.getElementById("senhaUsuario").value;
+    const confirmarSenha = document.getElementById("confirmarSenhaUsuario").value;
+    if (nome === "" || email === "" || cpf === "" || senha === "" || confirmarSenha === "") {
+        alert("Por favor, preencha todos os campos.");
+    }else if (senha !== confirmarSenha) {
+        alert("As senhas não coincidem.");
+    }else{
+        alert("Cadastro realizado com sucesso!");
+        cadastroUsuario = true;
+        mostrarTela("secHome");
+        document.getElementById("perfilNome").textContent = "Nome: " + nome;
+        document.getElementById("perfilEmail").textContent = "Email: " + email;
+        document.getElementById("perfilCPF").textContent = "CPF: " + cpf;
+    }
+})

@@ -229,7 +229,8 @@ textarea {
     justify-content: center;
 }
 #secHome h2,
-#secHome p{
+#secHome p,
+#secPerfil h2{
     padding-left: 30px;
 }
 
@@ -245,13 +246,17 @@ textarea {
 }
 
 #secCadUsuario{
-    display: none;
-}
-#secCadUsuario{
+    display: flex;
     justify-content: center;
     padding: 24px;
+    box-sizing: border-box;
 }
 #btnPerfil{
     background-color: transparent;
     border: none;
+}
+#perfil{
+    display: flex;
+    align-items: center;
+    padding: 10px;
 }
